@@ -15,7 +15,7 @@ public class Histogram implements Iterable<Integer> {
         histogram.put(value, count(value) + 1);
     }
 
-    private int count(int value) {
+    public int count(int value) {
         return histogram.getOrDefault(value, 0);
     }
 

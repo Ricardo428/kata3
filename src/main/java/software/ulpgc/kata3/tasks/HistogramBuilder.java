@@ -1,9 +1,8 @@
-package software.ulpgc.kata3.io.tasks;
+package software.ulpgc.kata3.tasks;
 
 import software.ulpgc.kata3.model.Histogram;
 import software.ulpgc.kata3.model.Movie;
 
-import java.awt.*;
 import java.util.function.Function;
 import java.util.List;
 public class HistogramBuilder {
