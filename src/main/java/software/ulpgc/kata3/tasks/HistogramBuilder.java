@@ -3,6 +3,7 @@ package software.ulpgc.kata3.tasks;
 import software.ulpgc.kata3.model.Histogram;
 import software.ulpgc.kata3.model.Movie;
 
+import java.awt.*;
 import java.util.function.Function;
 import java.util.List;
 public class HistogramBuilder {
@@ -17,6 +18,6 @@ public class HistogramBuilder {
         for (Movie movie : movies) {
             histogram.add((int) function.apply(movie));
         }
-        return  histogram;
+        return histogram;
     }
 }
